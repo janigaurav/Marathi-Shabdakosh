@@ -4,10 +4,10 @@ A static Marathi-English and English-Marathi dictionary API for use with static 
 
 ## Base URL
 
-`https://bitwisebro.github.io/Marathi-Shabdakosh`
+`https://janigaurav.github.io/Marathi-Shabdakosh`
 
 ## Example Request: 
-Get English Translation for 'Aai': https://bitwisebro.github.io/Marathi-Shabdakosh/mar-eng/Aai/
+Get English Translation for 'Aai': https://janigaurav.github.io/Marathi-Shabdakosh/mar-eng/Aai/
 
 ## Endpoints
 
